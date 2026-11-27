@@ -1,0 +1,6 @@
+# Every statement below contains one syntax error
+DEPOSIT 101;
+TRANSFER 101 102;
+CHECK_BALANCE 101
+WITHDRAW 101 500 20;
+101 500;
